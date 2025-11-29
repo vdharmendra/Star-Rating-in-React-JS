@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Star-Rating-in-React-JS/static/css/main.698ae780.css",
+    "main.js": "/Star-Rating-in-React-JS/static/js/main.84ffbf7e.js",
+    "index.html": "/Star-Rating-in-React-JS/index.html",
+    "main.698ae780.css.map": "/Star-Rating-in-React-JS/static/css/main.698ae780.css.map",
+    "main.84ffbf7e.js.map": "/Star-Rating-in-React-JS/static/js/main.84ffbf7e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.698ae780.css",
+    "static/js/main.84ffbf7e.js"
+  ]
+}
